@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="top-bar d-flex align-items-center justify-content-between px-3">
+        <div class="logo">
+            <i class="fa-brands fa-spotify fs-2 text-white"></i>
+        </div>
+
+        <div class="search-container d-flex align-items-center">
+            <div class="home-icon me-2">
+                <i class="fa-solid fa-house text-white"></i>
+            </div>
+            <div class="search-bar">
+                <i class="fa-solid fa-magnifying-glass text-secondary"></i>
+                <input type="text" placeholder="O que você quer ouvir?">
+                <i class="fa-solid fa-box-archive border-start ps-2 text-secondary cursor-pointer"></i>
+            </div>
+        </div>
+
+        <div class="top-buttons d-flex align-items-center">
+            <button class="btn-text d-none d-lg-block">Premium</button>
+            <button class="btn-text d-none d-lg-block">Suporte</button>
+            <button class="btn-text d-none d-lg-block border-end pe-3 me-3">Baixar</button>
+            <button class="btn-text fw-bold">Inscrever-se</button>
+            <button class="btn-white">Entrar</button>
+        </div>
+    </header>
+
+    <div class="main-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-content">
+                <div class="library-header d-flex justify-content-between align-items-center mb-4">
+                    <button class="nav-link p-0 fw-bold">Sua Biblioteca</button>
+                    <i class="fa-solid fa-plus cursor-pointer"></i>
+                </div>
+
+                <div class="library-card mb-3">
+                    <p class="fw-bold m-0">Crie sua primeira playlist</p>
+                    <p class="small text-secondary">É fácil, vamos te ajudar.</p>
+                    <button class="btn-spotify-white">Criar playlist</button>
+                </div>
+
+                <div class="library-card">
+                    <p class="fw-bold m-0">Que tal seguir um podcast novo?</p>
+                    <p class="small text-secondary">Avisaremos você sobre novos episódios.</p>
+                </div>
+
+                <div class="sidebar-footer px-3 mt-auto pt-4">
+                    <div class="legal-links d-flex flex-wrap gap-2 mb-4">
+                        <a href="#">Legal</a>
+                        <a href="#">Segurança e Centro de privacidade</a>
+                        <a href="#">Politicas de privacidade</a>
+                        <a href="#">Cookies</a>
+                        <a href="#">Sobre anúncios</a>
+                        <a href="#">Acessibilidade</a>
+                    </div>
+                    <button class="btn-lang">
+                        <i class="fa-solid fa-globe me-1"></i> Português do Brasil
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <section class="content-section">
+                <div class="d-flex justify-content-between align-items-end mb-3">
+                    <h2 class="h4 fw-bold m-0">Músicas em alta</h2>
+                    <span class="text-secondary small fw-bold cursor-pointer hover-underline">Mostrar tudo</span>
+                </div>
+
+                <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-3">
+                    <div class="col">
+                        <div class="spotify-card">
+                            <div class="img-container">
+                                <img src="alee.jpg" alt="Última Vez">
+                                <div class="play-hover"><i class="fa-solid fa-play"></i></div>
+                            </div>
+                            <p class="card-title">ÚLTIMA VEZ</p>
+                            <p class="card-desc">Alee, Neckklace</p>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="spotify-card">
+                            <div class="img-container">
+                                <img src="alee 2.avif" alt="Luz Cama e Ação">
+                                <div class="play-hover"><i class="fa-solid fa-play"></i></div>
+                            </div>
+                            <p class="card-title">LUZ, CAMA E AÇÃO</p>
+                            <p class="card-desc">Alee, Mc Cabelinho, Qualywev1</p>
+                        </div>
+                    </div>
+                    <div class="col"><div class="spotify-card"><div class="img-container"><img src="brandao 3.jpg" alt=""><div class="play-hover"><i class="fa-solid fa-play"></i></div></div><p class="card-title">NOITE PERFEITA</p><p class="card-desc">Brandão85</p></div></div>
+                    <div class="col"><div class="spotify-card"><div class="img-container"><img src="alee 2.avif" alt=""><div class="play-hover"><i class="fa-solid fa-play"></i></div></div><p class="card-title">TUDO DE NOVO</p><p class="card-desc">Alee, Filipe Ret, Qualywev1</p></div></div>
+                    <div class="col"><div class="spotify-card"><div class="img-container"><img src="alee.jpg" alt=""><div class="play-hover"><i class="fa-solid fa-play"></i></div></div><p class="card-title">ESTRESSE</p><p class="card-desc">Alee</p></div></div>
+                    <div class="col"><div class="spotify-card"><div class="img-container"><img src="teto 4.jpg" alt=""><div class="play-hover"><i class="fa-solid fa-play"></i></div></div><p class="card-title">YES OR NO</p><p class="card-desc">Teto</p></div></div>
+                </div>
+            </section>
+
+            <section class="content-section mt-5">
+                <div class="d-flex justify-content-between align-items-end mb-3">
+                    <h2 class="h4 fw-bold m-0">Artistas populares</h2>
+                    <span class="text-secondary small fw-bold cursor-pointer hover-underline">Mostrar tudo</span>
+                </div>
+
+                <div class="row row-cols-2 row-cols-md-3 row-cols-lg-6 g-3">
+                    <div class="col"><div class="spotify-card artist"><div class="img-container"><img src="tcheo.jpg" alt=""><div class="play-hover"><i class="fa-solid fa-play"></i></div></div><p class="card-title">Só Visualizou</p><p class="card-desc">Tchelo, G.A, Retroboy</p></div></div>
+                    <div class="col"><div class="spotify-card artist"><div class="img-container"><img src="tokioo.jpg" alt=""><div class="play-hover"><i class="fa-solid fa-play"></i></div></div><p class="card-title">NEM ERA PRA EU TÁ AQUI</p><p class="card-desc">TOKIODK, TerrorDosBeats</p></div></div>
+                    <div class="col"><div class="spotify-card artist"><div class="img-container"><img src="wiu.jpg" alt=""><div class="play-hover"><i class="fa-solid fa-play"></i></div></div><p class="card-title">Coração de Gelo</p><p class="card-desc">Wiu</p></div></div>
+                    <div class="col"><div class="spotify-card artist"><div class="img-container"><img src="teto 4.jpg" alt=""><div class="play-hover"><i class="fa-solid fa-play"></i></div></div><p class="card-title">NÃO PARE</p><p class="card-desc">Teto</p></div></div>
+                    <div class="col"><div class="spotify-card artist"><div class="img-container"><img src="tcheo.jpg" alt=""><div class="play-hover"><i class="fa-solid fa-play"></i></div></div><p class="card-title">Barras e Barras||</p><p class="card-desc">Tchelo, Retroboy</p></div></div>
+                    <div class="col"><div class="spotify-card artist"><div class="img-container"><img src="tokioo.jpg" alt=""><div class="play-hover"><i class="fa-solid fa-play"></i></div></div><p class="card-title">KEN KARSON</p><p class="card-desc">TOKIODK, Luchinni</p></div></div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <footer class="footer-premium">
+        <div class="footer-content">
+            <div class="text-container">
+                <p class="title">Testar o Premium de graça</p>
+                <p class="subtitle">Inscreva-se para curtir música ilimitada e podcasts só com alguns anúncios. Não precisa de cartão de crédito.</p>
+            </div>
+            <div class="button-container">
+                <button class="btn-subscribe">Inscreva-se grátis</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scrypt.js"></script>
+</body>
+</html>
